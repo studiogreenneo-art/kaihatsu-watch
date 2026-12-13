@@ -168,11 +168,11 @@ function render(){
   document.getElementById("rows").innerHTML=(tech.length?head("新技術・商品","発売前の新しい技術と商品",STAGES_T)+tech.map(rowHtml).join(""):"")+(reg.length?head("制度・補助金","来年度以降の制度が決まり、受付が始まるまでの段階",STAGES_R)+reg.map(rowHtml).join(""):"")||'<p style="padding:16px">この分野の案件はまだありません。</p>';
 }
 const SUB=[
-{"name":"給湯省エネ2026","who":"国（経済産業省）","lo":65,"hi":65,"asof":"2026-12-06","note":"うち撤去加算は撤去加算予算の32%。予約は11月16日まで（終了）、交付申請は遅くとも12月31日まで","url":"https://kyutou-shoene2026.meti.go.jp/"},
-{"name":"先進的窓リノベ2026","who":"国（環境省）","lo":43,"hi":43,"asof":"2026-12-06","note":"交付申請は遅くとも12月31日まで","url":"https://window-renovation2026.env.go.jp/"},
-{"name":"みらいエコ住宅2026（リフォーム）","who":"国（国土交通省）","lo":19,"hi":19,"asof":"2026-12-06","note":"予約は11月16日まで（終了）、交付申請は遅くとも12月31日まで","url":"https://mirai-eco2026.mlit.go.jp/"},
-{"name":"信州健康ゼロエネ住宅助成金（リフォームタイプ第2期）","who":"長野県","lo":82,"hi":82,"asof":"2026-12-04","note":"残り2件程度（県の目安）。第2期は12月1日から受付（予算額に達した日に終了、超えた場合は抽選の場合あり）","url":"https://www.shinshu0ene.jp/info/docs/2886.html"},
-{"name":"信州健康ゼロエネ住宅助成金（リフォームタイプ第1期）","who":"長野県","lo":67,"hi":67,"asof":"2026-12-04","note":"残り27件程度（県の目安）。受付は2027年1月29日まで（予算額に達した日に終了、超えた場合は抽選の場合あり）","url":"https://www.shinshu0ene.jp/info/docs/2886.html"},
+{"name":"給湯省エネ2026","who":"国（経済産業省）","lo":67,"hi":67,"asof":"2026-12-13","note":"うち撤去加算は撤去加算予算の33%。予約は11月16日まで（終了）、交付申請は遅くとも12月31日まで","url":"https://kyutou-shoene2026.meti.go.jp/"},
+{"name":"先進的窓リノベ2026","who":"国（環境省）","lo":45,"hi":45,"asof":"2026-12-13","note":"交付申請は遅くとも12月31日まで","url":"https://window-renovation2026.env.go.jp/"},
+{"name":"みらいエコ住宅2026（リフォーム）","who":"国（国土交通省）","lo":21,"hi":21,"asof":"2026-12-13","note":"予約は11月16日まで（終了）、交付申請は遅くとも12月31日まで","url":"https://mirai-eco2026.mlit.go.jp/"},
+{"name":"信州健康ゼロエネ住宅助成金（リフォームタイプ第2期）","who":"長野県","lo":88,"hi":88,"asof":"2026-12-11","note":"残り1件程度（県の目安）。第2期は12月1日から受付（予算額に達した日に終了、超えた場合は抽選の場合あり）","url":"https://www.shinshu0ene.jp/info/docs/2893.html"},
+{"name":"信州健康ゼロエネ住宅助成金（リフォームタイプ第1期）","who":"長野県","lo":72,"hi":72,"asof":"2026-12-11","note":"残り23件程度（県の目安）。受付は2027年1月29日まで（予算額に達した日に終了、超えた場合は抽選の場合あり）","url":"https://www.shinshu0ene.jp/info/docs/2893.html"},
 {"name":"住まいのゼロカーボン推進補助金","who":"松本市","lo":100,"hi":100,"closed":true,"asof":"2026-11-30","note":"市は「11月30日をもって、申請受付を終了しました」としています","url":"https://www.city.matsumoto.nagano.jp/soshiki/85/4406.html"},
 {"name":"住宅用地球温暖化対策設備設置補助金","who":"安曇野市","lo":96,"hi":96,"asof":"2026-12-04","note":"太陽光・蓄電池など。断熱・窓・給湯器は対象外","url":"https://www.city.azumino.nagano.jp/site/kankyo-gomi/10197.html"}
 ];
